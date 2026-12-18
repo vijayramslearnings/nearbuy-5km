@@ -1,0 +1,7 @@
+services:
+  - type: web
+    name: nearbuy-5km
+    runtime: docker
+    plan: free
+    autoDeploy: true
+    healthCheckPath: /

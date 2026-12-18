@@ -1,0 +1,16 @@
+export const Palette = {
+  bg: '#F6F7FB',
+  card: '#FFFFFF',
+  text: '#111827',
+  subtext: '#6B7280',
+  border: '#E5E7EB',
+  orange: '#FC8019',
+  orangeSoft: '#FFF2E6',
+  green: '#1BA672',
+  greenSoft: '#E7F6EC',
+  navy: '#1E293B',
+  amberBg: '#F3ECE1',
+  amberText: '#7C582B',
+  red: '#DC2626',
+  redSoft: '#FEE2E2',
+};
